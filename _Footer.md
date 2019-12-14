@@ -1,1 +1,1 @@
-© Geschafft. Licensed under the MIT License.
+© Cedric Kim. Licensed under the MIT License.
